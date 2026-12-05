@@ -15,7 +15,7 @@
   <img src="./profile-assets/languages.svg?v=mono2" width="49%" alt="Top languages"/>
 </p>
 
-<p align="center"><img src="./profile-assets/activity-terminal-demo.svg?v=mono2" width="100%" alt="Activity (demo): 190 commits, current streak 1 day, longest streak 91 days."/></p>
+<p align="center"><img src="./profile-assets/activity-terminal.svg" width="100%" alt="GitHub activity through December 5, 2026: 212 contributions, current streak 1d, longest streak 4d."/></p>
 
 <p align="center">
   <a href="https://github.com/rishijawale/Mansik&#95;Santulan&#95;Score"><img src="./profile-assets/repo-1.svg?v=mono2" width="49%" alt="Mansik&#95;Santulan&#95;Score"/></a>
